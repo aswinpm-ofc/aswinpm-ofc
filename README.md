@@ -1,96 +1,197 @@
-README
-
 <div align="center">
 
-Aswin P M
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:2979FF&height=200&section=header&text=Hi,%20I'm%20Aswin&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=fadeIn" alt="Header Banner"/>
 
-AI & Data Science · Research-oriented Machine Learning · Software Engineering
+<p>
+  <img src="./assets/ascii-cyber-portal.gif" width="100%" alt="ASCII Cyber Animation"/>
+</p>
 
-Integrated MSc Computer Science (AI & Data Science)
-Department of Computer Science, CUSAT
+**Aswin P M** — Integrated MSc CS (AI & Data Science) @ DCS-CUSAT
 
-<img src="./assets/ascii-cyber-portal.gif" width="780" alt="ASCII cyber portal animation"/>
+<a href="https://github.com/aswinpm-ofc">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=2500&pause=700&color=F2A65A&center=true&vCenter=true&width=500&lines=Developer;Creator;Learner;Explorer" alt="Typing SVG"/>
+</a>
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)
-![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
-
-From Kerala's chai stalls to protein embeddings.
+*Code • Create • Experiment • Improve* 👋
 
 </div>
 
-About Me
+<br>
 
-I'm an Integrated MSc Computer Science student at Cochin University of Science and Technology (CUSAT), interested in the intersection of artificial intelligence, scientific research, software engineering, and creative computing.
+## 👨‍💻 About Me
 
-I enjoy working through the entire process of building something: investigating a problem, preparing data, experimenting with models, developing a system, and refining the experience around it.
+I'm a developer and creative enthusiast who likes combining **technology, design, and problem-solving** — from mapping Kerala's chai stalls to modeling how drugs bind to proteins.
 
-My primary interests are deep learning, representation learning, computational linguistics, AI-powered applications, and full-stack development.
+I work across **full-stack development, machine learning research, AI & data science, and computational linguistics**, and I enjoy the parts of a project that often get overlooked: debugging the strange issue at 2 AM, finding problems in a data pipeline, experimenting with a model, or adding that final layer of polish to a UI.
 
-Featured Work
+Right now I'm exploring **AI/ML research**, building software projects
 
-AI & Research
+<br>
 
-Project	Focus	Development stage
-HIPM_DTA	Drug–target affinity prediction using molecular and protein embeddings from ChemBERTa-2 and ESM2. Exploring cross-attention architectures, Davis and KIBA benchmarks, and cold-start evaluation.	Research in progress
-AURUM	Experimental XAUUSD time-series analysis system using machine learning, BiLSTM models, multi-timeframe signals, backtesting, and simulation-only evaluation.	Experimental prototype
-Malayalam → SQL	Natural-language-to-SQL generation for Malayalam, accounting for agglutinative morphology and sandhi forms.	Project
+## 🎓 Education
 
-Software & Product Engineering
+**Integrated MSc Computer Science — AI & Data Science**
+**DCS-CUSAT**
 
-Project	Focus	Stack
-SYNAPSE	Local-first browser extension for preserving useful conversation context when switching between AI assistants.	Browser extension · JavaScript
-ChaiMap	Interactive tea-shop discovery platform inspired by Kerala's chai culture, with maps and weather context.	Leaflet · Supabase · OpenWeatherMap
-JobEasy	Services marketplace connecting customers and workers, with authentication, security controls, storage, and rate limiting.	React · Express · MongoDB
-CineTix	Desktop movie ticket booking application.	Java · Swing
+Currently exploring the intersection of **artificial intelligence, data, software engineering, and creative technology**.
 
-<!-- Add direct repository or demo links to project names when their public URLs are available. -->
+<br>
 
-Technical Toolkit
+## 💼 Experience & Interests
 
-Area	Technologies
-Languages	Python · Java · JavaScript · C · C++ · Kotlin · R
-Machine Learning & Research	PyTorch · NumPy · SciPy · Jupyter · scikit-learn
-Frontend	React · Vite · Leaflet · HTML · CSS · jQuery
-Backend & Data	Node.js · Express · MongoDB · SQLite · Supabase
-Developer Tools	Git · GitHub Actions · FFmpeg · Render
-Creative Computing	Canvas API · Programmatic graphics · Audio/video processing
+### 🤖 AI & Machine Learning
 
-Research & Current Exploration
+Interested in **deep learning, NLP, transformers, embeddings, representation learning, and AI-powered applications**.
 
-- Computational drug discovery: drug–target interaction modelling, molecular and protein representations, and generalization to unseen drugs or targets.
-- Natural language processing: transformers, attention mechanisms, embeddings, Malayalam language processing, and retrieval-based applications.
-- Time-series modelling: sequential deep learning, walk-forward validation, and simulation-based evaluation.
-- AI infrastructure: context portability, local-first workflows, and practical human–AI interaction.
-- Computer vision: digital image and video processing, foreground segmentation, and visual experimentation.
+Currently experimenting with machine-learning architectures, scientific datasets, model evaluation, and research-oriented workflows.
 
-I am particularly interested in understanding not only whether a model works, but why it works, how it fails, and whether it generalizes beyond its training data.
+### 💻 Software Development
 
-Creative Technology
+Experience building applications from the ground up, including **authentication, APIs, databases, backend services, frontend interfaces, deployment, and security-focused features**.
 
-Outside research and application development, I explore generative visuals, particle systems, interactive canvas effects, animation, and programmatic audio/video synthesis.
+### 🌐 Web Development
 
-Tools I enjoy: FFmpeg, After Effects, Premiere Pro, Lightroom, and Canva.
+Enjoy building **interactive, modern, and visually polished web applications**, especially when functionality and design can work together.
 
-GitHub Activity
+### 📊 Data & Research
+
+Interested in using data to discover patterns, run experiments, evaluate models, and turn complex datasets into useful systems.
+
+### 🎨 Creative Technology
+
+I also enjoy the creative side of computing — **generative visuals, animation, image editing, video processing, interactive effects, and programmatic graphics**.
+
+<br>
+
+## 🌐 Connect
+
+<p align="center">
+
+<a href="https://github.com/aswinpm-ofc">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/aswinpm-ofc/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:aswinpmofc@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://instagram.com/_.a.swin._">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+</p>
+
+<br>
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+</p>
+
+### Frameworks & Libraries
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" />
+</p>
+
+### Data & ML
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+</p>
+
+### Tools & Platforms
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
+</p>
+
+<br>
+
+## 🎨 Creative & Generative
+
+I like pushing pixels and waveforms directly instead of only through a framework: synthesizing audio and generating video frames programmatically, building interactive canvas effects and particle physics from scratch, and putting real design care into glassmorphic and map-based UI.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Canvas_API-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" />
+  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+</p>
+
+<br>
+
+## 🚀 Featured Projects
+
+| Project             | What it is                                                                                                                                                                                                                                      | Stack                                |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+| **HIPM_DTA**        | Drug–target affinity research — iterating cross-attention architectures (ChemBERTa-2 + ESM2 embeddings) on the Davis/KIBA benchmarks; earlier reproduced a *Nature Communications* 2026 model end-to-end, beating its results on 4 of 5 metrics | Python, PyTorch, Jupyter             |
+| **ChaiMap**         | Map-based tea-shop finder inspired by Kerala's chai culture, with live weather context                                                                                                                                                          | Leaflet.js, Supabase, OpenWeatherMap |
+| **JobEasy**         | Services marketplace, overhauled for production: auth, security headers, S3 storage, rate limiting                                                                                                                                              | React, Express, MongoDB              |
+| **Malayalam → SQL** | Natural-language-to-SQL generator handling Malayalam's agglutinative morphology and sandhi forms                                                                                                                                                | Python, SQLite                       |
+| **CineTix**         | BookMyShow-style movie ticket booking desktop app (~1,760 lines)                                                                                                                                                                                | Java, Swing                          |
+
+<br>
+
+## 🧠 Currently Learning
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2200&pause=700&color=E31837&center=true&vCenter=true&width=650&lines=Deep+Learning;Natural+Language+Processing;Transformers+%26+Attention;AI+%26+Data+Science;Full-Stack+Development;System+Design;Creative+Coding;Building+Something+New..." alt="Currently Learning"/>
+</p>
+
+<p align="center">
+  <i>Always learning. Always experimenting. Always building.</i>
+</p>
+
+<br>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aswinpm-ofc&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswinpm-ofc&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aswinpm-ofc&theme=tokyonight&hide_border=true" />
+</p>
+
+<br>
 
 <div align="center">
 
-<img height="160" alt="Aswin's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=aswinpm-ofc&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="160" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswinpm-ofc&layout=compact&theme=tokyonight&hide_border=true"/>
+⭐️ **From chai stalls to protein embeddings — thanks for stopping by.**
 
-<img width="70%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=aswinpm-ofc&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-
-Open to research collaborations, internships, and interesting engineering projects.
-
-Explore my repositories · Connect on LinkedIn · Get in touch
-
-CODE · CREATE · EXPERIMENT · REPEAT
+`CODE` • `CREATE` • `EXPLORE` • `REPEAT`
 
 </div>
-
