@@ -1,3 +1,5 @@
+README
+
 <div align="center">
 
 Aswin P M
@@ -9,10 +11,10 @@ Department of Computer Science, CUSAT
 
 <img src="./assets/ascii-cyber-portal.gif" width="780" alt="ASCII cyber portal animation"/>
 
-
-
-
-
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)
+![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)
+![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
 
 From Kerala's chai stalls to protein embeddings.
 
@@ -30,105 +32,38 @@ Featured Work
 
 AI & Research
 
-Project
-
-Focus
-
-Development stage
-
-HIPM_DTA
-
-Drug–target affinity prediction using molecular and protein embeddings from ChemBERTa-2 and ESM2. Exploring cross-attention architectures, Davis and KIBA benchmarks, and cold-start evaluation.
-
-Research in progress
-
-AURUM
-
-Experimental XAUUSD time-series analysis system using machine learning, BiLSTM models, multi-timeframe signals, backtesting, and simulation-only evaluation.
-
-Experimental prototype
-
-Malayalam → SQL
-
-Natural-language-to-SQL generation for Malayalam, accounting for agglutinative morphology and sandhi forms.
-
-Project
+Project	Focus	Development stage
+HIPM_DTA	Drug–target affinity prediction using molecular and protein embeddings from ChemBERTa-2 and ESM2. Exploring cross-attention architectures, Davis and KIBA benchmarks, and cold-start evaluation.	Research in progress
+AURUM	Experimental XAUUSD time-series analysis system using machine learning, BiLSTM models, multi-timeframe signals, backtesting, and simulation-only evaluation.	Experimental prototype
+Malayalam → SQL	Natural-language-to-SQL generation for Malayalam, accounting for agglutinative morphology and sandhi forms.	Project
 
 Software & Product Engineering
 
-Project
-
-Focus
-
-Stack
-
-SYNAPSE
-
-Local-first browser extension for preserving useful conversation context when switching between AI assistants.
-
-Browser extension · JavaScript
-
-ChaiMap
-
-Interactive tea-shop discovery platform inspired by Kerala's chai culture, with maps and weather context.
-
-Leaflet · Supabase · OpenWeatherMap
-
-JobEasy
-
-Services marketplace connecting customers and workers, with authentication, security controls, storage, and rate limiting.
-
-React · Express · MongoDB
-
-CineTix
-
-Desktop movie ticket booking application.
-
-Java · Swing
+Project	Focus	Stack
+SYNAPSE	Local-first browser extension for preserving useful conversation context when switching between AI assistants.	Browser extension · JavaScript
+ChaiMap	Interactive tea-shop discovery platform inspired by Kerala's chai culture, with maps and weather context.	Leaflet · Supabase · OpenWeatherMap
+JobEasy	Services marketplace connecting customers and workers, with authentication, security controls, storage, and rate limiting.	React · Express · MongoDB
+CineTix	Desktop movie ticket booking application.	Java · Swing
 
 <!-- Add direct repository or demo links to project names when their public URLs are available. -->
 
 Technical Toolkit
 
-Area
-
-Technologies
-
-Languages
-
-Python · Java · JavaScript · C · C++ · Kotlin · R
-
-Machine Learning & Research
-
-PyTorch · NumPy · SciPy · Jupyter · scikit-learn
-
-Frontend
-
-React · Vite · Leaflet · HTML · CSS · jQuery
-
-Backend & Data
-
-Node.js · Express · MongoDB · SQLite · Supabase
-
-Developer Tools
-
-Git · GitHub Actions · FFmpeg · Render
-
-Creative Computing
-
-Canvas API · Programmatic graphics · Audio/video processing
+Area	Technologies
+Languages	Python · Java · JavaScript · C · C++ · Kotlin · R
+Machine Learning & Research	PyTorch · NumPy · SciPy · Jupyter · scikit-learn
+Frontend	React · Vite · Leaflet · HTML · CSS · jQuery
+Backend & Data	Node.js · Express · MongoDB · SQLite · Supabase
+Developer Tools	Git · GitHub Actions · FFmpeg · Render
+Creative Computing	Canvas API · Programmatic graphics · Audio/video processing
 
 Research & Current Exploration
 
-Computational drug discovery: drug–target interaction modelling, molecular and protein representations, and generalization to unseen drugs or targets.
-
-Natural language processing: transformers, attention mechanisms, embeddings, Malayalam language processing, and retrieval-based applications.
-
-Time-series modelling: sequential deep learning, walk-forward validation, and simulation-based evaluation.
-
-AI infrastructure: context portability, local-first workflows, and practical human–AI interaction.
-
-Computer vision: digital image and video processing, foreground segmentation, and visual experimentation.
+- Computational drug discovery: drug–target interaction modelling, molecular and protein representations, and generalization to unseen drugs or targets.
+- Natural language processing: transformers, attention mechanisms, embeddings, Malayalam language processing, and retrieval-based applications.
+- Time-series modelling: sequential deep learning, walk-forward validation, and simulation-based evaluation.
+- AI infrastructure: context portability, local-first workflows, and practical human–AI interaction.
+- Computer vision: digital image and video processing, foreground segmentation, and visual experimentation.
 
 I am particularly interested in understanding not only whether a model works, but why it works, how it fails, and whether it generalizes beyond its training data.
 
@@ -158,3 +93,4 @@ Explore my repositories · Connect on LinkedIn · Get in touch
 CODE · CREATE · EXPERIMENT · REPEAT
 
 </div>
+
